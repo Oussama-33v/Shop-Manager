@@ -31,6 +31,7 @@ The project is split into two phases:
 
 ## 🗂️ Project Structure
 
+```text
 shop-manager/
 ├── index.html              # Main application entry point
 ├── src/
@@ -60,4 +61,4 @@ Navigate to http://localhost:5500 (or the port shown in your terminal/server)
 
 📌 Notes & Future ImprovementsAdd automated unit/integration tests for filtering logic and state updates.Support caching or offline fallback when external services are slow or unavailable.Expand accessibility (ARIA labels, keyboard navigation on filters, modals, and buttons).
 
-👤 AuthorOussama Akhrraz — Full Stack Web Developer trainee at YouCode.
+👤 Author Oussama Akhrraz — Full Stack Web Developer trainee at YouCode.
