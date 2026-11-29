@@ -51,8 +51,7 @@
         <ul id="products" class="bg-blue-0 grid grid-cols-4 grid-rows gap-4">
 
         </ul>
-        <dialog id="my-cart-dialog"
-            class="w-[90%] rounded-2xl shadow-xl p-0 backdrop:bg-black/60">
+        <dialog id="my-cart-dialog" class="w-[90%] rounded-2xl shadow-xl p-0 backdrop:bg-black/60">
             <section id="selected-products" class="w-full flex flex-col gap-4 bg- p-6 rounded-3xl">
                 <div class="flex items-center justify-between">
                     <h2 class="font-bold text-3xl text-[#2475AF]">My cart</h2>
@@ -152,8 +151,11 @@
             </section>
         </dialog>
     </main>
-    <script src="js/data-fetched.js"></script>
-    <script src="js/main.js"></script>
+    <script src="src/api.js"></script>
+    <script src="src/main.js"></script>
+    <script src="src/localStorage.js"></script>
+    <script src="src/ui.js"></script>
+
     <script>
         const myCartDialog = document.getElementById("my-cart-dialog");
         function showCartClick() {
