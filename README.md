@@ -44,6 +44,7 @@ shop-manager/
 └── .env.example            # Environment variables template (if API keys/endpoints are used)
 
 Adjust directory and file names above to match your exact repository layout.
+```text
 
 🛠️ Tech StackFrontend: HTML5, CSS3 / Tailwind CSS, JavaScript (ES6+ Modules)Data & External Services: REST APIs / JSON data sources / fetch APITooling & Workflow: Git, GitHub, VS Code
 
