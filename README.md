@@ -1,4 +1,4 @@
-Markdown# Shop Manager 🛒 (Parts 1 & 2)
+Shop Manager 🛒 (Parts 1 & 2)
 
 > **Connecting a web application to external services and data** — A complete e-commerce catalog and shop management web application built across two progressive iterations (**Shop Manager 1/2** and **Shop Manager 2/2**).
 
@@ -44,7 +44,6 @@ shop-manager/
 └── .env.example            # Environment variables template (if API keys/endpoints are used)
 
 Adjust directory and file names above to match your exact repository layout.
-```text
 
 🛠️ Tech StackFrontend: HTML5, CSS3 / Tailwind CSS, JavaScript (ES6+ Modules)Data & External Services: REST APIs / JSON data sources / fetch APITooling & Workflow: Git, GitHub, VS Code
 
