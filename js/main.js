@@ -4,13 +4,6 @@ const categoryInput = document.getElementById('category');
 const priceInput = document.getElementById('maxPrice');
 const cartProducts = document.querySelector('#product-card');
 
-const fullNameInput = document.getElementById('full-name');
-const emailInput = document.getElementById('email');
-const phoneNumberInput = document.getElementById('phone-number');
-const clientLocationInput = document.getElementById('client-location');
-const clientCityInput = document.getElementById('client-city');
-const codePostalInput = document.getElementById('code-postal');
-const formValidationBtn = document.getElementById('reservation-validation-btn');
 
 
 
@@ -196,4 +189,37 @@ function calculatePriceTotal(quantity, price) {
         total = price
     }
     return total
+}
+
+function checkInputsValidaion(input) {
+    let validInput = input.value.trim()
+    if (validInput == '') {
+        input.value = '';
+        return;
+    }
+    return validInput;
+}
+
+
+const fullNameInput = document.getElementById('full-name');
+const emailInput = document.getElementById('email');
+const phoneNumberInput = document.getElementById('phone-number');
+const clientLocationInput = document.getElementById('client-location');
+const clientCityInput = document.getElementById('client-city');
+const codePostalInput = document.getElementById('code-postal');
+const formValidationBtn = document.getElementById('reservation-validation-btn');
+
+
+
+function makeReservation() {
+    let fullName = checkInputsValidaion(fullNameInput);
+    let email = checkInputsValidaion(emailInput);
+    let phone = checkInputsValidaion(phoneNumberInput);
+    let location = checkInputsValidaion(clientLocationInput);
+    let city = checkInputsValidaion(clientCityInput);
+    let codePost = checkInputsValidaion(codePostalInput);
+
+    
+
+
 }
