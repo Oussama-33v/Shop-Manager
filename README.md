@@ -53,9 +53,9 @@ Configure environment variables (if applicable)Bashcp .env.example .env
 Add any required API base URLs or keys in .env (never commit real secrets to Git).Start a local serverUsing VS Code Live Server: Open index.html and click Go Live.Using Node / npx:Bashnpx serve .
 Using Python:Bashpython3 -m http.server 5500
 Open in browser
-Navigate to http://localhost:5500 (or the port shown in your terminal/server)
+Navigate to http://localhost:5500 (or the port shown in your terminal/server).
 
-.🔄 Evolution: Part 1 vs. Part 2AspectShop Manager 1/2Shop Manager 2/2FocusInitial catalog UI, filtering, and baseline external data hookupDeeper service integration, state robustness, and full interactive flowsData HandlingFetches and displays catalog items with basic filteringHandles async states, errors, updates, and multi-criteria filtering more thoroughlyUser ActionsBrowse, search, filter, and basic item interactionsComplete shop/cart workflows with synchronized totals and state updates
+🔄 Evolution: Part 1 vs. Part 2AspectShop Manager 1/2Shop Manager 2/2FocusInitial catalog UI, filtering, and baseline external data hookupDeeper service integration, state robustness, and full interactive flowsData HandlingFetches and displays catalog items with basic filteringHandles async states, errors, updates, and multi-criteria filtering more thoroughlyUser ActionsBrowse, search, filter, and basic item interactionsComplete shop/cart workflows with synchronized totals and state updates.
 
 🧪 Testing & Verification Checklist[ ] Catalog items render properly with name, price, category, and stock status.[ ] Keyword search and category/price/stock filters return expected results and reset cleanly.[ ] Empty states display clearly when no products match active filters.[ ] External service / API responses render accurately, and network/API errors fail gracefully.[ ] Cart or shop actions update quantities, totals, and UI state without inconsistencies.[ ] Layout remains usable and legible across desktop and mobile screen sizes.
 
