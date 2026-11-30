@@ -160,7 +160,8 @@
         const myCartDialog = document.getElementById("my-cart-dialog");
         function showCartClick() {
             myCartDialog.showModal();
-            displayMyCart(myCart)
+            let cartItems = readCartFromLS()
+            displayMyCart(cartItems)
         }
         function closeCartClick() {
             myCartDialog.close();
