@@ -8,7 +8,6 @@ const cartProducts = document.querySelector('#product-card');
 
 
 
-const myCart = [];
 
 initApp()
 
@@ -32,7 +31,7 @@ function searchForProductsByName() {
 }
 
 function filterByCategorye() {
-    categoryInput.addEventListener('change', async (event) => {
+    categoryInput.addEventListener('change', async () => {
         let selectedCategory = categoryInput.value
         let products = await fetchApi(`${baseUrl}/products?categoryId=${selectedCategory}`)
         displayProductes(products)
@@ -60,7 +59,8 @@ productsSection.addEventListener('click', (e) => {
         const productId = e.target.dataset.id;
         seccussfullAddToCart();
         addProductToCart(productId);
-        calculatePriceTotal(myCart);
+        let cartItems = readCartFromLS()
+        calculatePriceTotal(cartItems);
     }
     return;
 });
@@ -68,23 +68,23 @@ productsSection.addEventListener('click', (e) => {
 async function addProductToCart(productId) {
     const products = await fetchApi(baseUrl + '/products');
     let product = products.find(product => { return product.id == productId });
-    let existenProducts = myCart.find(order => order.id == productId)
+    let cartItems = readCartFromLS();
+    let existenProducts = cartItems.find(order => order.id == productId)
     if (existenProducts) {
         existenProducts.quantity++;
     }
     else {
         product.quantity = 1;
-        myCart.push(product)
+        cartItems.push(product)
+        saveCartToLS(cartItems);
     }
-    displayMyCart(myCart);
-
 }
 
 
 function seccussfullAddToCart() {
     Swal.fire({
         title: "Added",
-        text: "Product added to cart succass",
+        text: "Product added to cart with succass",
         icon: "success"
     });
 }
@@ -107,7 +107,6 @@ function checkInputsValidaion(input) {
     }
     return validInput;
 }
-
 
 const fullNameInput = document.getElementById('full-name');
 const emailInput = document.getElementById('email');
