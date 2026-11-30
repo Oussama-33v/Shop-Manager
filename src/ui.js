@@ -38,7 +38,9 @@ function displayProductes(data) {
     };
 }
 
-function displayMyCart(data) {
+function displayMyCart(data = readCartFromLS()) { 
+    console.log(data);
+    
     if (data.length == 0) {
         cartProducts.innerHTML = `
             <div class="col-span-full flex flex-col items-center justify-center min-h-[60vh] text-center">
